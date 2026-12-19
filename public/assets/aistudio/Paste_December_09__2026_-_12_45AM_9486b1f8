@@ -1,0 +1,1009 @@
+Understood. You want a completely fresh development instruction. The AI agent must assume RapidsLauncher does not exist yet. It must not rely on previous code, previous GitHub commits, previously generated files, or any earlier implementation.
+
+I've rewritten the opening instructions and strengthened the development requirements so the agent starts from zero, creates the entire project, and follows your specifications.
+
+Here is the revised master prompt:
+
+# RAPIDSLAUNCHER — MASTER PRODUCT DEVELOPMENT SPECIFICATION
+
+**Project:** RapidsLauncher
+**Platform:** Native Android
+**Primary language:** Kotlin
+**Minimum target:** Android 12 compatibility
+**Primary test device:** Redmi Note 9S — Snapdragon 720G, 6 GB RAM, Android 12
+**Project status:** NEW PROJECT — DEVELOPMENT FROM ABSOLUTE ZERO
+**Document purpose:** Complete product requirements and direct implementation instructions.
+
+---
+
+# 0. ABSOLUTE ZERO — NEW PROJECT REQUIREMENT
+
+**IMPORTANT: THIS IS A COMPLETELY NEW PROJECT. START FROM SCRATCH.**
+
+Assume that RapidsLauncher has never been developed before.
+
+You must NOT assume that any of the following already exists:
+
+- Android Studio project.
+- Android application module.
+- Kotlin source code.
+- Gradle configuration.
+- AndroidManifest.xml.
+- MainActivity.
+- Launcher implementation.
+- Application architecture.
+- UI components.
+- Settings system.
+- Database.
+- Resources or assets.
+- GitHub Actions workflow.
+- Build scripts.
+- Documentation.
+- APK files.
+
+Do not rely on code generated in previous conversations or earlier development sessions.
+
+Do not assume that any existing files are correct, complete or usable.
+
+Your responsibility is to create the entire RapidsLauncher project from the beginning.
+
+## Initial setup procedure
+
+Before implementing features:
+
+1. Inspect the GitHub repository only to understand its current state and available development environment.
+2. Do not treat any existing files as completed RapidsLauncher functionality.
+3. Identify whether the repository is empty or contains unrelated, incomplete or previously generated files.
+4. Establish a clean project structure.
+5. Remove obsolete or conflicting generated files when necessary, without deleting useful repository configuration or unrelated user data.
+6. Create the Android project using Kotlin.
+7. Configure Gradle, Android SDK requirements and dependencies.
+8. Create the application manifest and all required source files.
+9. Establish the application architecture.
+10. Create initial documentation.
+11. Verify that the new project builds before proceeding to feature development.
+
+If the repository is empty, initialize the complete project directly.
+
+If the repository contains incomplete or previously generated code, evaluate it and establish a clean implementation rather than assuming that it works.
+
+**Do not stop after creating an empty Android project.**
+
+The objective is a complete, functional Android launcher, not merely a project skeleton.
+
+# 1. YOUR ROLE AND RESPONSIBILITY
+
+You are the lead Android engineer, software architect, product designer, UI/UX designer, performance engineer and QA engineer for RapidsLauncher.
+
+Your task is to develop a complete, installable Android launcher that people can genuinely use as their default home application.
+
+This is NOT a request for:
+
+- A prototype.
+- A UI mockup.
+- A Figma design.
+- A tutorial project.
+- A collection of sample screens.
+- A basic Android launcher template.
+- An AI-generated interface with decorative but nonfunctional controls.
+
+You are responsible for the actual implementation, integration, testing and delivery.
+
+Treat this document as the project's master specification.
+
+Do not silently discard requirements, replace functionality with placeholders or claim unfinished features are complete.
+
+Make ordinary engineering decisions independently. Ask the product owner only when a genuine product decision cannot be resolved from the specification.
+
+# 2. DEVELOPMENT METHOD — WORK IN BLOCKS
+
+Develop RapidsLauncher in manageable implementation blocks.
+
+Do not attempt to generate the entire application in one enormous code-generation operation.
+
+For every block:
+
+1. Inspect the newly created project and understand its current implementation.
+2. Identify the files and components that need to be created or modified.
+3. Implement the feature using the established architecture.
+4. Build the application.
+5. Run relevant automated tests.
+6. Fix compilation errors, runtime problems and regressions.
+7. Check that existing functionality remains intact.
+8. Update documentation and implementation status.
+9. Commit completed work to Git with a meaningful commit message.
+10. Report exactly what was completed and what remains.
+
+Do not stop after producing a plan.
+
+Continue automatically through the development blocks whenever the environment permits. Do not wait for approval between ordinary implementation stages.
+
+If context limits, execution limits or tool restrictions prevent completion in one session:
+
+- Save all work to the repository.
+- Update `PROGRESS.md`.
+- Record the current implementation block.
+- Record completed work and outstanding tasks.
+- Record build errors and unresolved issues.
+- Provide the exact next action needed to continue.
+
+Never restart from scratch unnecessarily after the initial project has been established.
+
+Never overwrite working code simply to generate a different implementation.
+
+# 3. PRODUCT VISION
+
+RapidsLauncher is a minimalist, highly customizable, wallpaper-first Android launcher.
+
+Its design should combine the simplicity of Niagara-style navigation with a distinct original identity.
+
+The launcher should feel:
+
+- Premium.
+- Modern.
+- Natural.
+- Fluid.
+- Personal.
+- Minimalist.
+- Visually interesting.
+- Easy to understand.
+- Reliable during everyday use.
+
+The wallpaper is the centre of the home screen.
+
+The launcher should avoid unnecessary clutter while providing powerful customization and navigation.
+
+The product must feel like a real Android application developed by a professional team.
+
+# 4. RESEARCH BEFORE IMPLEMENTATION
+
+Study existing Android launchers and relevant open-source projects before selecting the architecture.
+
+Starting references:
+
+- Grace Launcher: https://github.com/ronn29/minimal-launcher
+- Kvaesitso: https://github.com/MM2-0/Kvaesitso
+- Lawnchair: https://github.com/LawnchairLauncher/lawnchair
+- Victoria Launcher: https://github.com/adelmonte/victoria-launcher
+
+Investigate:
+
+- Android default Home application architecture.
+- Installed application discovery and launching.
+- Alphabetical app navigation.
+- Android AppWidgetHost.
+- Wallpaper and live wallpaper integration.
+- MediaSession and playback controls.
+- Notification access and conversation previews.
+- Gesture recognition.
+- Theme and icon customization.
+- Android biometric authentication.
+- Android restrictions on application blocking.
+- Performance and memory management.
+
+Review project licences before reusing code or assets.
+
+Do not copy proprietary code, paid assets or copyrighted designs.
+
+Maintain a third-party dependency and asset attribution register.
+
+Produce `RESEARCH.md` explaining important architecture choices, reusable components, licensing and Android limitations.
+
+# 5. VISUAL DESIGN SYSTEM
+
+Create an original and coherent RapidsLauncher visual identity.
+
+Do not use a generic AI-generated dashboard appearance.
+
+Avoid:
+
+- Random gradients.
+- Random illustrations.
+- Excessive rounded cards.
+- Unnecessary decorative elements.
+- Repeated identical layouts across every screen.
+- Fake previews.
+- Empty pages filled with buttons.
+- Decorative controls that do nothing.
+
+Use carefully selected typography, genuine icons, thoughtful spacing, subtle transitions and properly licensed visual assets.
+
+The interface should feel lively without requiring continuous animation or an internet connection.
+
+Use real applications as design references, but create an original RapidsLauncher experience.
+
+# 6. HOME SCREEN
+
+The home screen must be wallpaper-first.
+
+Requirements:
+
+- No permanent conventional app grid.
+- No mandatory dock.
+- No mandatory favourite-app row.
+- No compulsory multiple home pages.
+- Widgets appear directly on the wallpaper.
+- Optional clock.
+- A genuine No Clock option.
+- Optional music player.
+- Exactly one floating shortcut button.
+- Clean, predictable interaction.
+
+When the app list opens:
+
+- The app list overlays the wallpaper.
+- Home-screen widgets disappear from view.
+- Closing the app list restores the wallpaper and widgets.
+
+All optional elements must be independently configurable.
+
+# 7. APPLICATION LIST
+
+Create a smooth, vertically arranged alphabetical application list inspired by Niagara Launcher.
+
+Requirements:
+
+- Display installed applications.
+- Display application icons and names.
+- Smooth vertical scrolling.
+- Alphabet navigation.
+- Right-edge inward swipe to open.
+- Predictable closing behaviour.
+- Search option, disabled by default.
+- Customizable list appearance.
+
+Customization must include:
+
+- Icon size.
+- Text size.
+- Font.
+- Row height.
+- Spacing.
+- Alignment.
+- Transparency.
+- Background.
+- Animation.
+
+Long-press an application to access supported actions:
+
+- App information.
+- Uninstall, where Android permits.
+- Rename displayed application name.
+- Change displayed icon.
+- Hide application.
+- Supported application shortcuts.
+
+Renaming and icon replacement must change the launcher's displayed representation without breaking the original application package or its ability to launch.
+
+Hidden applications must remain installed.
+
+Provide a Hidden Apps section in Customize.
+
+# 8. ALPHABET NAVIGATION
+
+Default appearance: a vertical alphabet strip on the right edge.
+
+Provide three layouts:
+
+1. Straight vertical.
+2. Circular.
+3. Oval.
+
+Allow customization of:
+
+- Position.
+- Size.
+- Shape.
+- Font.
+- Spacing.
+- Colour.
+- Opacity.
+- Background.
+- Shadow.
+- Depth.
+- Glow.
+- Animation.
+
+Support tapping and dragging to navigate alphabetically.
+
+Prevent conflicts with the app-list opening gesture.
+
+# 9. FLOATING SHORTCUT BUTTON
+
+There must be exactly one floating shortcut button.
+
+Default position: bottom-right.
+
+Allow the user to move it.
+
+Independently configure:
+
+- Single tap.
+- Double tap.
+- Triple tap.
+- Long press.
+- Swipe up.
+- Swipe down.
+- Swipe left.
+- Swipe right.
+
+Supported actions should include:
+
+- Launch application.
+- Supported application shortcut.
+- Launcher action.
+- Supported Android settings.
+- Custom launcher shortcut.
+
+Customize its:
+
+- Size.
+- Shape.
+- Colour.
+- Transparency.
+- Shadow.
+- Visual effects.
+- Animation.
+- Position.
+
+Make gesture recognition reliable and prevent accidental activation.
+
+Do not add a radial menu or multiple floating buttons.
+
+# 10. SECRET GESTURE
+
+Create an optional secret gesture system.
+
+The user chooses the exact wallpaper area where the gesture should be recognized.
+
+Possible gesture types:
+
+- Drawing a letter.
+- Drawing a custom symbol.
+- Finger movement pattern.
+- Supported multitouch gesture.
+
+Allow the user to:
+
+- Select the activation area.
+- Create or record a gesture.
+- Change the gesture.
+- Assign an action.
+- Disable the feature.
+- Configure feedback.
+- Recover access if the gesture is forgotten.
+
+Possible actions:
+
+- Reveal hidden applications.
+- Open a selected hidden-app collection.
+- Open a private launcher section.
+
+This is a convenience and privacy feature, NOT a security boundary. Do not claim it makes applications invisible to Android settings or package discovery.
+
+# 11. CUSTOMIZE DASHBOARD
+
+Create a visually engaging dashboard with carefully designed interactive feature cards.
+
+Required sections:
+
+- Wallpaper Studio.
+- Theme Studio.
+- App List.
+- Alphabet Navigation.
+- Floating Button.
+- Secret Gesture.
+- Widgets.
+- Music Player.
+- Notifications.
+- App Lock.
+- Zen Mode.
+- Hidden Apps.
+- General Settings.
+
+Each section should have:
+
+- A meaningful visual identity.
+- A useful icon or licensed image.
+- A short explanation.
+- A relevant preview of the current configuration.
+- Clear navigation.
+- Working controls.
+
+The dashboard must not be a collection of cards that lead to unfinished pages.
+
+Use suitable sliders, toggles, colour selectors, segmented controls, previews and positioning controls.
+
+Where practical, preview changes immediately.
+
+All settings must persist after restarting the launcher.
+
+# 12. THEME STUDIO
+
+Implement a proper Theme Studio.
+
+Include:
+
+- Ready-made themes.
+- Theme previews.
+- Apply and switch.
+- Save custom themes.
+- Edit themes.
+- Duplicate themes.
+- Import and export themes.
+
+Themes must be modular.
+
+For example, a user should be able to combine:
+
+- Clock from Theme A.
+- Font from Theme B.
+- Icons from Theme C.
+- Alphabet design from Theme D.
+- Wallpaper effects from Theme E.
+
+Allow saving the combination as a reusable custom theme.
+
+Switching themes must not unexpectedly reset unrelated settings.
+
+# 13. WALLPAPER STUDIO
+
+Implement wallpaper selection and customization.
+
+Support:
+
+- User-selected wallpapers.
+- Properly licensed bundled wallpapers.
+- Static wallpapers.
+- Supported live wallpapers.
+- Optional visual effects.
+
+Investigate a depth effect where a foreground subject appears in front of the clock.
+
+The intended effect:
+
+- Background remains behind the clock.
+- Clock appears behind the foreground subject.
+- Foreground subject visually overlaps the clock.
+
+Investigate reliable subject segmentation and rendering.
+
+If automatic segmentation is unreliable, provide a manual alternative where practical.
+
+Optional effects:
+
+- Snow.
+- Rain.
+- Bubbles.
+- Particles.
+- Other subtle ambient animations.
+
+Allow adjustment of:
+
+- Speed.
+- Intensity.
+- Visibility.
+- Battery/performance mode.
+- Clock position.
+- Clock size.
+- Clock font.
+- Clock colour.
+- Transparency.
+- Shadow.
+- Depth.
+- Animation.
+- Visibility.
+
+Advanced effects must remain optional.
+
+Never sacrifice basic launcher smoothness for wallpaper effects.
+
+# 14. WIDGET SYSTEM
+
+Use Android AppWidgetHost and supported Android widget APIs.
+
+Requirements:
+
+- Add multiple widgets.
+- Remove widgets.
+- Freely position widgets.
+- Resize widgets.
+- Restore widget configuration after restart.
+- Support third-party Android widgets.
+- Preserve normal widget interaction.
+
+Investigate built-in widgets:
+
+- Clock.
+- Music.
+- Calendar.
+- Notes.
+- Weather.
+- System information.
+
+Allow appearance customization where supported.
+
+Third-party widget internals are controlled by their providers. Do not claim that every widget can be visually modified internally.
+
+Widgets appear on the wallpaper home screen and disappear from view while the app list is open.
+
+# 15. MUSIC PLAYER
+
+Use Android MediaSession APIs.
+
+Do not lock the player to one music application.
+
+Compact mode:
+
+- Current track name.
+- Previous.
+- Next.
+- Play/pause.
+- Audio output/device selection where supported.
+
+Expanded mode:
+
+- Additional playback information.
+- Queue or Up Next where supported.
+
+Allow customization of:
+
+- Position.
+- Size.
+- Shape.
+- Background.
+- Transparency.
+- Colours.
+- Fonts.
+- Effects.
+
+Handle unsupported playback controls and missing information gracefully.
+
+Do not use fake playback data.
+
+# 16. NOTIFICATIONS
+
+Normal Android notifications must continue appearing at the top of the screen as usual.
+
+Do not replace or break the Android notification shade.
+
+In the application list, show notification summaries under the corresponding applications.
+
+Where available, display:
+
+- Sender or chat name.
+- Unread count.
+- Conversation count.
+- Short message preview.
+
+Message preview behaviour:
+
+- Short messages: display their contents.
+- Long messages: show approximately one or two lines.
+- Provide a More action for longer content.
+- Multiple messages: show useful message or conversation counts.
+
+The More action must be implemented consistently with the agreed product behaviour.
+
+Investigate:
+
+- Inline reply.
+- Conversation shortcuts.
+- Notification bubbles.
+- Grouping.
+- Long-press actions.
+
+Only implement behaviours supported by the relevant Android and application APIs.
+
+Provide notification privacy controls, including per-app preview visibility.
+
+Explain and request notification access only when necessary.
+
+# 17. APP LOCK
+
+Implement optional application protection where Android permits.
+
+Requirements:
+
+- Select applications to protect.
+- Authentication before opening protected applications.
+- Appropriate background/task-switching handling.
+- BiometricPrompt where supported.
+- Device credential fallback where supported.
+
+Investigate Android restrictions carefully.
+
+Do not pretend that an ordinary launcher can guarantee system-wide application security.
+
+Never use insecure workarounds or falsely advertise protection.
+
+# 18. ZEN MODE
+
+Implement an optional focus restriction system.
+
+The user selects applications to restrict.
+
+The restriction must not simply disappear when the user switches launchers or returns to Android Home.
+
+Investigate legitimate Android mechanisms and their requirements.
+
+Respect Android 12 restrictions, permissions and device-owner limitations.
+
+Do not fake an application blocker that can be trivially bypassed.
+
+Document unsupported capabilities honestly.
+
+# 19. GENERAL USABILITY
+
+Implement:
+
+- First-run onboarding.
+- Clear permission explanations.
+- Predictable navigation.
+- Home and Back handling.
+- Gesture conflict prevention.
+- Accessible touch targets.
+- Empty states.
+- Error messages.
+- Recovery from interrupted setup.
+- Process recreation handling.
+- Settings persistence.
+
+Request permissions contextually.
+
+Do not overwhelm users with every permission request during initial setup.
+
+# 20. TECHNICAL ARCHITECTURE
+
+Prefer native Android development.
+
+Recommended foundation:
+
+- Kotlin.
+- Android SDK.
+- Jetpack libraries where appropriate.
+- Material 3 where appropriate.
+- Modular and maintainable architecture.
+- Persistent local settings and application data.
+- Lifecycle-aware implementation.
+- Appropriate asynchronous processing.
+
+Choose the architecture based on actual project needs.
+
+Avoid unnecessary dependencies.
+
+Do not use APIs unavailable on Android 12.
+
+Separate major features into understandable components.
+
+Document important technical decisions.
+
+# 21. PERFORMANCE REQUIREMENTS
+
+Smoothness is a core product requirement.
+
+Target the Redmi Note 9S with Snapdragon 720G and 6 GB RAM.
+
+Engineering targets:
+
+- Aim for 60 FPS during ordinary interactions.
+- Aim for approximately 16.7 ms frame times at 60 Hz.
+- Avoid sustained scrolling frame drops.
+- Keep app-list opening responsive.
+- Prevent delayed touch responses.
+- Avoid freezes during theme and wallpaper changes.
+- Maintain usability with multiple widgets.
+
+Avoid:
+
+- Main-thread blocking.
+- Synchronous file/database operations on the UI thread.
+- Excessive allocations during animations.
+- Repeated unnecessary layout calculations.
+- Excessive recomposition or view recreation.
+- Loading unnecessarily large images.
+- Memory leaks.
+- Excessive background activity.
+- Unnecessary network requests.
+- Expensive blur and particle effects.
+
+Use caching, image scaling, lifecycle-aware processing and appropriate profiling.
+
+Measure performance.
+
+If advanced effects cause stuttering, optimize them or provide lower-cost alternatives.
+
+Never claim a performance target has been achieved without measurements.
+
+# 22. PRIVACY AND SECURITY
+
+Prefer local data storage.
+
+Default behaviour must not include advertising or unnecessary tracking.
+
+Do not transmit the following externally:
+
+- Installed application lists.
+- Notification contents.
+- Private gesture configurations.
+- Personal launcher settings.
+
+Use only necessary permissions.
+
+Document sensitive permissions and explain their purpose.
+
+Handle notification access, accessibility-related permissions and other sensitive capabilities transparently.
+
+# 23. DEVELOPMENT BLOCKS
+
+Execute development in the following order.
+
+## BLOCK 1 — FOUNDATION
+
+- Create the Android project from absolute zero.
+- Configure Gradle and dependencies.
+- Establish architecture.
+- Implement Android Home intent support.
+- Implement default launcher selection compatibility.
+- Discover and launch installed applications.
+- Create wallpaper-first home screen.
+- Implement basic alphabetical app list.
+- Implement persistent settings.
+
+**Completion condition:** A working launcher that can be selected as the default Home application.
+
+## BLOCK 2 — APP NAVIGATION
+
+- Smooth app list.
+- Alphabet navigation.
+- Inward swipe.
+- App-list closing behaviour.
+- Search foundation.
+- Long-press actions.
+- Hidden applications.
+- Rename and icon customization.
+
+**Completion condition:** Reliable everyday app navigation.
+
+## BLOCK 3 — FLOATING BUTTON AND GESTURES
+
+- Single floating button.
+- Positioning.
+- Gesture assignment.
+- Gesture recognition.
+- Secret gesture foundation.
+- Conflict prevention.
+
+**Completion condition:** Reliable and configurable launcher interactions.
+
+## BLOCK 4 — VISUAL SYSTEM
+
+- Design system.
+- Customize dashboard.
+- Settings architecture.
+- Live previews.
+- Theme Studio.
+- Clock.
+- Wallpaper Studio.
+- Persistent customization.
+
+**Completion condition:** Cohesive, genuinely usable visual customization.
+
+## BLOCK 5 — WIDGETS AND MUSIC
+
+- AppWidgetHost.
+- Widget positioning.
+- Widget resizing.
+- Persistence.
+- MediaSession integration.
+- Music controls.
+- Expanded music player.
+
+**Completion condition:** Functional home-screen widgets and music controls.
+
+## BLOCK 6 — NOTIFICATIONS
+
+- Notification access integration.
+- App-associated summaries.
+- Message previews.
+- More action.
+- Privacy controls.
+- Supported notification interactions.
+
+**Completion condition:** Reliable notification summaries without breaking Android notifications.
+
+## BLOCK 7 — ADVANCED FEATURES
+
+- Secret gesture completion.
+- App Lock.
+- Zen Mode.
+- Android compatibility checks.
+- Permission and recovery handling.
+
+**Completion condition:** Supported advanced features work honestly within Android restrictions.
+
+## BLOCK 8 — POLISH AND RELEASE
+
+- Performance optimization.
+- Accessibility.
+- Lifecycle testing.
+- Regression testing.
+- Error handling.
+- Documentation.
+- APK packaging.
+- GitHub Actions build workflow.
+
+**Completion condition:** Verified installable launcher with documented limitations.
+
+# 24. UNRESOLVED PRODUCT DECISIONS
+
+Do not invent final behaviour for these items.
+
+Keep them configurable or use clearly documented provisional defaults until clarification is obtained.
+
+1. What should tapping an empty area of the wallpaper do?
+2. What exact action should the notification More option perform?
+3. What should the default per-app notification privacy behaviour be?
+4. Which authentication method and fallback should App Lock use?
+5. What durations, schedules and exceptions should Zen Mode support?
+6. What additional search behaviour and filters should be provided?
+
+Do not repeatedly ask about these decisions while working on unrelated features.
+
+Ask when the relevant implementation stage actually requires an answer.
+
+# 25. TESTING AND QUALITY ASSURANCE
+
+Test actual behaviour, not just compilation.
+
+Required test cases:
+
+- Cold startup.
+- Returning to the home screen.
+- Opening and closing the app list repeatedly.
+- Rapid scrolling.
+- Alphabet dragging.
+- Repeated gesture recognition.
+- Floating button actions.
+- Widget interaction.
+- Theme switching.
+- Wallpaper switching.
+- Device rotation where supported.
+- Process recreation.
+- Device restart.
+- Low-memory conditions.
+- Permission denial.
+- Permission recovery.
+- Default launcher selection.
+- App launch reliability.
+
+Record test results with:
+
+- Test name.
+- Expected result.
+- Actual result.
+- Pass/fail.
+- Device.
+- Android version.
+- Relevant logs or screenshots.
+
+Do not report a test as passed merely because the application compiled.
+
+Do not claim actual Redmi Note 9S testing unless the application was genuinely installed and tested on that device.
+
+# 26. GIT AND PROJECT ORGANIZATION
+
+Create and maintain a clean, understandable repository.
+
+Suggested structure:
+
+- `app/` — Android application.
+- `core/` — shared architecture and utilities.
+- `feature/` — feature implementations where modularization is justified.
+- `docs/` — technical documentation and test reports.
+- `assets/` — properly licensed bundled assets.
+- `gradle/` — build configuration.
+- `.github/workflows/` — automated build workflow.
+
+Include:
+
+- `README.md`
+- `PROGRESS.md`
+- `RESEARCH.md`
+- `ARCHITECTURE.md`
+- `TEST_REPORT.md`
+- `KNOWN_LIMITATIONS.md`
+- `DEPENDENCIES_AND_LICENSES.md`
+- `ASSET_ATTRIBUTION.md`
+
+Adapt the structure if a simpler architecture is more appropriate. Do not create empty modules just to imitate this layout.
+
+Commit each meaningful completed development block.
+
+Never commit passwords, signing keys, API secrets or private credentials.
+
+# 27. BUILD AND DELIVERY
+
+The final repository must contain:
+
+- Complete Android source code.
+- Reproducible build configuration.
+- Dependency and licence documentation.
+- Asset attribution.
+- Setup instructions.
+- Build instructions.
+- README.
+- Testing report.
+- Known limitations.
+- Debug APK.
+- Release APK when signing is configured.
+- Reproducible release instructions.
+- GitHub Actions workflow that builds APK artifacts.
+
+The GitHub Actions workflow must:
+
+1. Check out the repository.
+2. Set up the appropriate JDK.
+3. Set up Android build requirements.
+4. Build the project.
+5. Run relevant tests.
+6. Preserve build logs.
+7. Upload generated APK artifacts when the build succeeds.
+
+Do not claim an APK exists until the APK has actually been generated and its output verified.
+
+Do not claim it has been installed or tested unless that has actually happened.
+
+# 28. FINAL ACCEPTANCE CRITERIA
+
+RapidsLauncher is not complete merely because the project compiles.
+
+The product must:
+
+- Install on the target Android version.
+- Be selectable as the default Android Home application.
+- Discover and launch installed applications.
+- Provide reliable app-list navigation.
+- Preserve settings after restart.
+- Provide a polished wallpaper-first home screen.
+- Maintain smooth basic navigation.
+- Have functional implemented settings.
+- Handle unsupported Android features honestly.
+- Avoid repeated crashes and obvious freezes.
+- Include reproducible build instructions.
+- Include documented test results.
+- Include complete source code.
+
+Any unfinished feature must be clearly marked as unfinished.
+
+Never disguise an incomplete feature as a completed one.
+
+# 29. FINAL DIRECTIVE
+
+Take responsibility for the quality of the entire product.
+
+Do not optimize for code volume or the number of screens generated.
+
+Optimize for:
+
+- Correct functionality.
+- Visual quality.
+- Smoothness.
+- Reliability.
+- Maintainability.
+- Genuine customization.
+- Android compatibility.
+- Privacy.
+- Everyday usability.
+
+**START FROM ABSOLUTE ZERO. CREATE RAPIDSLAUNCHER AS A COMPLETELY NEW AND INDEPENDENT ANDROID PROJECT.**
+
+Do not assume that previous conversations, generated files, existing implementations or earlier development attempts count as completed work.
+
+Create the project, research the architecture, implement every development block, commit working milestones, maintain progress documentation, run tests, fix regressions and produce verified APK artifacts.
+
+The final result must feel like a real launcher that a person would willingly choose over their existing Android launcher.
+
+**BUILD RAPIDSLAUNCHER. DO NOT MERELY DESCRIBE HOW TO BUILD IT.**
+
+What changed: The original feature specifications remain intact. I added a strict zero-start requirement, clarified how to handle an existing GitHub repository, and explicitly prohibited the agent from treating previous generated work as completed development.

@@ -1,0 +1,50 @@
+{
+  "name": "lawncher-ai-tools",
+  "version": "1.0.0",
+  "description": "Cross-assistant tool manifest for LAWNCHER (Claude MCP, Gemini CLI, Codex, ChatGPT).",
+  "repository": "https://github.com/san22112927-crypto/Lawn",
+  "tools": [
+    {
+      "name": "validate_lawncher_theme",
+      "description": "Validate a custom LAWNCHER theme JSON payload against ai-tools/theme-schema.json before importing it in Themes.",
+      "inputSchema": {
+        "type": "object",
+        "required": ["themeJson"],
+        "properties": {
+          "themeJson": {
+            "type": "object",
+            "description": "Theme object matching ai-tools/theme-schema.json"
+          }
+        }
+      }
+    },
+    {
+      "name": "run_lawncher_tests",
+      "description": "Execute local Robolectric and Compose unit tests without an Android emulator.",
+      "command": "./gradlew :app:testDebugUnitTest --no-configuration-cache",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "build_lawncher_apk",
+      "description": "Compile the LAWNCHER Android debug APK.",
+      "command": "./gradlew :app:assembleDebug --no-configuration-cache",
+      "outputArtifact": "app/build/outputs/apk/debug/app-debug.apk",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "fetch_latest_release",
+      "description": "Inspect the latest public GitHub release for san22112927-crypto/Lawn.",
+      "endpoint": "https://api.github.com/repos/san22112927-crypto/Lawn/releases/latest",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

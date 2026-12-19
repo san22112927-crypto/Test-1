@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/san22112927-crypto/Lawn/blob/main/ai-tools/theme-schema.json",
+  "title": "LAWNCHER ModularTheme",
+  "description": "Theme JSON format accepted by LAWNCHER ThemeJsonCodec and the in-app Upload .json importer.",
+  "type": "object",
+  "required": ["name", "accentColorArgb", "clock", "appList", "wallpaper"],
+  "properties": {
+    "id": { "type": "string", "description": "Optional unique identifier; auto-generated on import if omitted." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+    "category": { "type": "string", "default": "Community" },
+    "description": { "type": "string", "default": "Custom LAWNCHER theme" },
+    "accentColorArgb": {
+      "type": "integer",
+      "description": "32-bit unsigned ARGB integer (e.g. 4281911032 for #FF38BDF8)."
+    },
+    "uiSurface": {
+      "type": "string",
+      "enum": [
+        "WALLPAPER_MINIMAL", "PS5_CONSOLE_HUB", "XBOX_DYNAMIC_BLADES", "GAMING_STEAM_DECK",
+        "MONOLITH_NOIR", "DAYLIGHT_SWISS_LIGHT", "NOTHING_GLYPH_OS", "APPLE_GLASS_BENTO",
+        "JAPANDI_EDITORIAL", "RETRO_CRT_TERMINAL", "MAC_STAGE_DOCK", "CYBER_HUD_DECK",
+        "METRO_LIVE_TILES", "EINK_PAPER_READER", "CINEMA_POSTER_STAGE"
+      ],
+      "default": "WALLPAPER_MINIMAL"
+    },
+    "wallpaper": {
+      "type": "object",
+      "properties": {
+        "source": { "type": "string", "enum": ["BUNDLED", "LIVE_CANVAS", "CUSTOM_IMAGE", "SYSTEM"] },
+        "bundledId": { "type": "string", "default": "f1_paddock" },
+        "livePresetId": { "type": "string" },
+        "ambientEffect": { "type": "string", "enum": ["NONE", "STARFIELD", "AURORA", "DUST", "GLOW_RING"] },
+        "blurRadiusDp": { "type": "number", "minimum": 0, "maximum": 32 },
+        "dimAlpha": { "type": "number", "minimum": 0, "maximum": 0.85 },
+        "contrastBoost": { "type": "number", "minimum": 0.6, "maximum": 1.6 },
+        "saturation": { "type": "number", "minimum": 0.2, "maximum": 1.6 }
+      }
+    },
+    "clock": {
+      "type": "object",
+      "properties": {
+        "style": { "type": "string" },
+        "orientation": { "type": "string", "enum": ["HORIZONTAL", "VERTICAL_UP", "VERTICAL_DOWN", "TILTED_LEFT", "TILTED_RIGHT", "STACKED"] },
+        "font": { "type": "string" },
+        "sizeSp": { "type": "number", "minimum": 16, "maximum": 110 },
+        "colorArgb": { "type": "integer" },
+        "accentColorArgb": { "type": "integer" },
+        "showSeconds": { "type": "boolean" },
+        "showDate": { "type": "boolean" }
+      }
+    },
+    "appList": {
+      "type": "object",
+      "properties": {
+        "font": { "type": "string" },
+        "textSizeSp": { "type": "number", "minimum": 12, "maximum": 28 },
+        "textColorArgb": { "type": "integer" },
+        "backgroundColorArgb": { "type": "integer" },
+        "backgroundAlpha": { "type": "number", "minimum": 0, "maximum": 0.95 },
+        "iconStyle": { "type": "string", "enum": ["SYSTEM", "DOODLED", "OUTLINE_MONO", "PIXEL_MONO", "MINIMAL_CIRCLE", "TEXT_ONLY"] },
+        "showSectionHeaders": { "type": "boolean", "default": true }
+      }
+    },
+    "alphabetNav": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": true },
+        "layout": { "type": "string", "enum": ["STRAIGHT_LINE", "ROUND_ARC", "OVAL_EDGE"] },
+        "position": { "type": "string", "enum": ["RIGHT", "LEFT"] },
+        "colorArgb": { "type": "integer" },
+        "activeColorArgb": { "type": "integer" }
+      }
+    },
+    "floatingButton": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": true },
+        "shape": { "type": "string", "enum": ["CIRCLE", "SQUIRCLE", "PILL", "DIAMOND"] },
+        "effect": { "type": "string", "enum": ["GLOW", "RING", "FROST", "NONE"] },
+        "colorArgb": { "type": "integer" },
+        "iconColorArgb": { "type": "integer" }
+      }
+    }
+  }
+}

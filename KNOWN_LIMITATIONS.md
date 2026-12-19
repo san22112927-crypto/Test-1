@@ -1,0 +1,9 @@
+# RapidsLauncher — Known Limitations & Android Restrictions
+
+1. **App Lock Scope**: As a standard Android Home application, RapidsLauncher enforces `BiometricPrompt` / device-credential verification before launching protected apps from inside RapidsLauncher (App List, Private Vault, Floating Shortcut). Android does not allow an unprivileged launcher to block launches initiated from Android Settings, Recents, notifications, or another launcher.
+2. **Zen Mode Enforcement Scope**: Focus timers, schedules, and exception lists pause selected apps inside RapidsLauncher. Without Device Owner privileges or system Digital Wellbeing integration, users can still switch launchers or open apps via System Settings.
+3. **Secret Gesture Privacy Scope**: Hiding apps and protecting hidden collections behind a Secret Gesture is a privacy/convenience feature inside RapidsLauncher; it does not hide packages from Android Settings or `PackageManager`.
+4. **Depth Clock Segmentation**: Depth overlap uses sky-vs-subject luminance/color segmentation calibrated by the user-adjustable Subject Horizon slider for bundled and Photo-Picker static wallpapers. System live wallpapers cannot have foreground bitmaps extracted dynamically by a third-party launcher.
+5. **Notification Summaries & MediaSession Metadata**: Reading active notifications, inline replies, and active `MediaSession` track metadata requires explicit user permission via Android's Notification Access settings (`BIND_NOTIFICATION_LISTENER_SERVICE`).
+6. **Third-Party Widget Internals**: `AppWidgetHost` renders external widgets inside customizable launcher containers (position, size, backdrop opacity, corner radius), while internal widget layouts/colors remain controlled by each widget's provider app.
+7. **On-Device Profiling**: Frame-time measurements on physical Redmi Note 9S hardware (Snapdragon 720G, Android 12) have not yet been executed in this cloud environment.

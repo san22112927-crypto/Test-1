@@ -1,0 +1,47 @@
+openapi: 3.1.0
+info:
+  title: LAWNCHER GitHub & Theme Distribution API
+  version: 1.0.0
+  description: OpenAPI specification for inspecting LAWNCHER releases and fetching compatible JSON theme packs for ChatGPT Actions and Gemini Function Calling.
+servers:
+  - url: https://api.github.com
+    description: GitHub REST API
+paths:
+  /repos/san22112927-crypto/Lawn:
+    get:
+      operationId: getRepositoryMetadata
+      summary: Get LAWNCHER GitHub repository metadata
+      responses:
+        "200":
+          description: Repository metadata
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  full_name:
+                    type: string
+                  default_branch:
+                    type: string
+                  html_url:
+                    type: string
+  /repos/san22112927-crypto/Lawn/releases/latest:
+    get:
+      operationId: getLatestRelease
+      summary: Get the latest LAWNCHER APK release tag and download assets
+      responses:
+        "200":
+          description: Latest release details
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  tag_name:
+                    type: string
+                  name:
+                    type: string
+                  html_url:
+                    type: string
+                  published_at:
+                    type: string

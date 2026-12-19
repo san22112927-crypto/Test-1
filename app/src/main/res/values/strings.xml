@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LAWNCHER</string>
+    <string name="notification_listener_label">LAWNCHER Notification Summaries</string>
+    <string name="home_open_app_list_cd">Open application list</string>
+    <string name="home_floating_button_cd">Floating shortcut button</string>
+    <string name="home_customize_cd">Customize launcher</string>
+    <string name="onboarding_title">Welcome to LAWNCHER</string>
+    <string name="onboarding_subtitle">A calm, wallpaper-first home experience designed around effortless reach.</string>
+    <string name="onboarding_set_default">Set as Default Home</string>
+    <string name="onboarding_continue">Enter Home Screen</string>
+    <string name="app_list_empty_title">No applications in this view</string>
+    <string name="app_list_empty_subtitle">Clear the A–Z filter or unhide applications in Customize Studio.</string>
+    <string name="customize_title">Customize</string>
+    <string name="customize_activity_label">LAWNCHER Customize</string>
+    <string name="hidden_apps_title">Hidden Apps</string>
+    <string name="theme_studio_title">Theme Studio</string>
+    <string name="wallpaper_studio_title">Wallpaper Studio</string>
+    <string name="widgets_title">Widgets</string>
+    <string name="music_player_title">Music Player</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="app_lock_title">App Lock</string>
+    <string name="zen_mode_title">Zen Mode</string>
+    <string name="secret_gesture_title">Secret Gesture</string>
+    <string name="floating_button_title">Floating Button</string>
+    <string name="alphabet_nav_title">Alphabet Navigation</string>
+    <string name="app_list_settings_title">App List</string>
+    <string name="general_settings_title">General Settings</string>
+</resources>
